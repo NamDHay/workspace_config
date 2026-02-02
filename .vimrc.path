@@ -1,5 +1,1 @@
-set path+=/usr/include
-set path+=**
-
-set tags=$HOME/.vim/tags
-set tags+=$HOME/ws/barcli/tags
+set tags="C:\Users\ASUS\OneDrive\Desktop\mfg-script-v0.8.1\MFG-script\tags"
