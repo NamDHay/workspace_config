@@ -8,15 +8,36 @@ Plug 'voldikss/vim-floaterm'
 Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
 Plug 'junegunn/fzf.vim'
 
-Plug 'preservim/nerdtree', { 'on': ['NERDTreeToggle', 'NERDTreeFind', 'NERDTree'] }
-Plug 'PhilRunninger/nerdtree-visual-selection', { 'on': 'NERDTreeToggle' }
+Plug 'preservim/nerdtree'
+Plug 'PhilRunninger/nerdtree-visual-selection'
+Plug 'ryanoasis/vim-devicons'
+Plug 'tiagofumo/vim-nerdtree-syntax-highlight'
 
 Plug 'blueshirts/darcula'
 Plug 'dracula/vim', { 'as': 'dracula' }
 
 Plug 'preservim/tagbar'
 Plug 'ludovicchabant/vim-gutentags'
+Plug 'skywind3000/gutentags_plus'
 
 Plug 'itchyny/lightline.vim'
+
+Plug 'jlanzarotta/bufexplorer'
+
+" Plug 'makerj/vim-pdf'
+
+Plug 'beauwilliams/focus.nvim'
+
+Plug 'vim-scripts/vim-auto-save'
+
+" Plug 'scrooloose/syntastic'
+
+Plug 'valloric/youcompleteme'
+
+" Always track latest
+Plug 'rishi-opensource/vim-claude-code'
+
+" Pin to stable release
+Plug 'rishi-opensource/vim-claude-code', { 'tag': 'v1.4.1' }
 
 call plug#end()
